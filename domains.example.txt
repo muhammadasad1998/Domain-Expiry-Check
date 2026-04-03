@@ -1,0 +1,4 @@
+# Sample domains
+google.com
+openai.com
+example.pk
